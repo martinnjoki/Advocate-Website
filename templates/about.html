@@ -1,0 +1,391 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Advocate</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="/">
+                <i class="bi bi-shield-check"></i>
+                Advocate
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/about">
+
+                            About
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/services">
+
+                            Services
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/contact">
+
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="about-hero">
+
+        <div class="container text-center text-white">
+
+            <span class="hero-badge">
+                About The Advocate
+            </span>
+
+            <h1 class="about-hero-title mt-4">
+
+                Dedicated To Justice,
+                Integrity & Professionalism
+
+            </h1>
+
+            <p class="about-hero-text mt-4">
+
+                Trusted legal representation providing
+                strategic legal solutions for individuals,
+                families, and businesses.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section class="about-main-section">
+
+        <div class="container">
+
+            <div class="row align-items-center g-5">
+
+                <!-- IMAGE -->
+
+                <div class="col-lg-5">
+
+                    <img src="https://images.unsplash.com/photo-1528740561666-dc2479dc08ab?q=80&w=1200&auto=format&fit=crop"
+                        class="img-fluid advocate-image">
+
+                </div>
+
+
+
+                <!-- CONTENT -->
+
+                <div class="col-lg-7">
+
+                    <span class="section-badge">
+                        Professional Legal Representation
+                    </span>
+
+                    <h2 class="section-title mt-4">
+
+                        Experienced Advocate
+                        Offering Trusted Legal Services
+
+                    </h2>
+
+                    <p class="section-text mt-4">
+
+                        We are committed to providing
+                        exceptional legal consultation,
+                        strategic advocacy,
+                        and client-focused legal representation.
+
+                    </p>
+
+                    <p class="section-text">
+
+                        Our mission is to deliver
+                        reliable legal solutions while maintaining
+                        professionalism, confidentiality,
+                        and integrity in every case handled.
+
+                    </p>
+
+
+
+                    <!-- EXPERIENCE BOXES -->
+
+                    <div class="row mt-5 g-4">
+
+                        <div class="col-md-4">
+
+                            <div class="experience-box text-center">
+
+                                <h2>10+</h2>
+
+                                <p>
+                                    Years Experience
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-4">
+
+                            <div class="experience-box text-center">
+
+                                <h2>500+</h2>
+
+                                <p>
+                                    Cases Handled
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-4">
+
+                            <div class="experience-box text-center">
+
+                                <h2>98%</h2>
+
+                                <p>
+                                    Client Satisfaction
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= WHY CHOOSE US ================= -->
+
+    <section class="why-section">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <span class="section-badge">
+                    Why Choose Us
+                </span>
+
+                <h2 class="section-title mt-4">
+
+                    Professional Legal Services
+                    Built On Trust
+
+                </h2>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <!-- BOX 1 -->
+
+                <div class="col-md-4">
+
+                    <div class="why-box text-center">
+
+                        <i class="bi bi-shield-check"></i>
+
+                        <h4>Integrity</h4>
+
+                        <p>
+                            Ethical legal representation
+                            with transparency and honesty.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOX 2 -->
+
+                <div class="col-md-4">
+
+                    <div class="why-box text-center">
+
+                        <i class="bi bi-person-check"></i>
+
+                        <h4>Client Focused</h4>
+
+                        <p>
+                            Personalized legal strategies
+                            tailored to every client.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOX 3 -->
+
+                <div class="col-md-4">
+
+                    <div class="why-box text-center">
+
+                        <i class="bi bi-award"></i>
+
+                        <h4>Professional Excellence</h4>
+
+                        <p>
+                            Committed to delivering
+                            high-quality legal services.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= CTA ================= -->
+
+    <section class="about-cta-section">
+
+        <div class="container text-center text-white">
+
+            <h2 class="cta-title">
+
+                Need Professional Legal Guidance?
+
+            </h2>
+
+            <p class="mt-4">
+
+                Schedule a consultation today and receive
+                trusted legal support.
+
+            </p>
+
+            <a href="/contact" class="btn btn-warning btn-lg rounded-pill px-5 mt-4">
+
+                Book Consultation
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer-section">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-md-6 text-white">
+
+                    <h4>Advocate Website</h4>
+
+                    <p>
+                        Professional Legal Representation
+                    </p>
+
+                </div>
+
+                <div class="col-md-6 text-md-end text-white">
+
+                    <p>
+                        © 2026 All Rights Reserved
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
+{% endblock %}

@@ -1,0 +1,744 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+    overflow-x: hidden;
+}
+
+
+/* ================= NAVBAR ================= */
+
+.custom-navbar {
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(8px);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 26px;
+}
+
+.nav-link {
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important;
+}
+
+
+/* ================= HERO ================= */
+
+.hero-section {
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.75),
+            rgba(0, 0, 0, 0.75)),
+
+        url('https://images.unsplash.com/photo-1436450412740-6b988f486c6b?q=80&w=1400&auto=format&fit=crop');
+
+    background-size: cover;
+    background-position: center;
+
+    min-height: 100vh;
+}
+
+.hero-badge {
+
+    background: rgba(255, 255, 255, 0.1);
+
+    padding: 12px 25px;
+
+    border-radius: 50px;
+
+    color: #ffc107;
+
+    font-weight: bold;
+}
+
+.hero-title {
+
+    font-size: 65px;
+
+    font-weight: bold;
+
+    line-height: 1.2;
+}
+
+.hero-text {
+
+    font-size: 20px;
+
+    line-height: 1.9;
+}
+
+.hero-image {
+
+    border-radius: 30px;
+
+    max-height: 650px;
+
+    object-fit: cover;
+
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.4);
+}
+
+
+/* ================= FEATURES ================= */
+
+.features-section {
+
+    margin-top: -70px;
+
+    position: relative;
+
+    z-index: 10;
+}
+
+.feature-card {
+
+    background: white;
+
+    padding: 40px 30px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+
+    transition: 0.4s;
+}
+
+.feature-card:hover {
+
+    transform: translateY(-10px);
+}
+
+.feature-card i {
+
+    font-size: 55px;
+
+    color: #0d1b2a;
+
+    margin-bottom: 20px;
+}
+
+
+/* ================= ABOUT ================= */
+
+.about-section {
+
+    padding: 120px 0;
+}
+
+.about-image {
+
+    border-radius: 30px;
+
+    height: 550px;
+
+    width: 100%;
+
+    object-fit: cover;
+
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.1);
+}
+
+
+/* ================= TITLES ================= */
+
+.section-badge {
+
+    background: #e9ecef;
+
+    padding: 10px 25px;
+
+    border-radius: 50px;
+
+    color: #0d1b2a;
+
+    font-weight: bold;
+}
+
+.section-title {
+
+    font-size: 50px;
+
+    font-weight: bold;
+
+    color: #0d1b2a;
+}
+
+.section-text {
+
+    font-size: 18px;
+
+    line-height: 1.9;
+}
+
+
+/* ================= SERVICES ================= */
+
+.services-section {
+
+    padding: 120px 0;
+
+    background: white;
+}
+
+.service-card {
+
+    background: #f8f9fa;
+
+    padding: 40px 30px;
+
+    border-radius: 25px;
+
+    transition: 0.4s;
+
+    height: 100%;
+}
+
+.service-card:hover {
+
+    background: #0d1b2a;
+
+    color: white;
+
+    transform: translateY(-10px);
+}
+
+.service-card i {
+
+    font-size: 50px;
+
+    color: #ffc107;
+
+    margin-bottom: 20px;
+}
+
+
+/* ================= CTA ================= */
+
+.cta-section {
+
+    background: #0d1b2a;
+
+    padding: 100px 0;
+}
+
+.cta-title {
+
+    font-size: 50px;
+
+    font-weight: bold;
+}
+
+
+/* ================= FOOTER ================= */
+
+.footer-section {
+
+    background: black;
+
+    padding: 30px 0;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width: 768px) {
+
+    .hero-title {
+
+        font-size: 40px;
+    }
+
+    .hero-text {
+
+        font-size: 18px;
+    }
+
+    .section-title {
+
+        font-size: 35px;
+    }
+
+    .hero-section {
+
+        text-align: center;
+    }
+
+    .hero-image {
+
+        margin-top: 50px;
+    }
+
+}
+
+/* ================= APPOINTMENT HERO ================= */
+
+.appointment-hero {
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.75),
+            rgba(0, 0, 0, 0.75)),
+
+        url('https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1400&auto=format&fit=crop');
+
+    background-size: cover;
+    background-position: center;
+
+    padding-top: 180px;
+    padding-bottom: 120px;
+}
+
+.appointment-title {
+
+    font-size: 60px;
+
+    font-weight: bold;
+}
+
+.appointment-text {
+
+    font-size: 20px;
+
+    line-height: 1.9;
+
+    max-width: 800px;
+
+    margin: auto;
+}
+
+
+/* ================= APPOINTMENT SECTION ================= */
+
+.appointment-section {
+
+    padding: 120px 0;
+
+    background: #f8f9fa;
+}
+
+.appointment-card {
+
+    background: white;
+
+    padding: 50px;
+
+    border-radius: 30px;
+
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.08);
+}
+
+.form-title {
+
+    font-size: 40px;
+
+    font-weight: bold;
+
+    color: #0d1b2a;
+}
+
+.custom-input {
+
+    border-radius: 12px;
+
+    padding: 14px;
+
+    border: 1px solid #ddd;
+}
+
+.custom-input:focus {
+
+    border-color: #ffc107;
+
+    box-shadow: none;
+}
+
+.input-group-text {
+
+    background: #0d1b2a;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 12px 0 0 12px;
+}
+
+.book-btn {
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.book-btn:hover {
+
+    transform: translateY(-3px);
+}
+
+
+/* ================= FEATURES ================= */
+
+.appointment-feature {
+
+    display: flex;
+
+    align-items: start;
+
+    gap: 15px;
+
+    margin-bottom: 30px;
+}
+
+.appointment-feature i {
+
+    color: #ffc107;
+
+    font-size: 28px;
+}
+
+.appointment-feature h5 {
+
+    font-weight: bold;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width: 768px) {
+
+    .appointment-title {
+
+        font-size: 40px;
+    }
+
+    .appointment-card {
+
+        padding: 30px;
+    }
+
+}
+
+/* ================= SERVICE LINKS ================= */
+
+.service-link {
+
+    text-decoration: none;
+
+    color: inherit;
+}
+
+.learn-more {
+
+    display: inline-block;
+
+    margin-top: 20px;
+
+    font-weight: bold;
+
+    color: #ffc107;
+}
+
+
+/* ================= SERVICE PAGE ================= */
+
+.service-hero {
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.75),
+            rgba(0, 0, 0, 0.75)),
+
+        url('https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1400&auto=format&fit=crop');
+
+    background-size: cover;
+    background-position: center;
+
+    padding: 160px 0 120px;
+}
+
+.service-page-title {
+
+    font-size: 60px;
+
+    font-weight: bold;
+}
+
+.service-page-text {
+
+    font-size: 20px;
+
+    max-width: 800px;
+
+    margin: auto;
+
+    line-height: 1.9;
+}
+
+.single-service-section {
+
+    padding: 120px 0;
+}
+
+.single-service-image {
+
+    border-radius: 30px;
+
+    height: 500px;
+
+    width: 100%;
+
+    object-fit: cover;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* ================= ABOUT HERO ================= */
+
+.about-hero {
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.75),
+            rgba(0, 0, 0, 0.75)),
+
+        url('https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1400&auto=format&fit=crop');
+
+    background-size: cover;
+    background-position: center;
+
+    padding-top: 180px;
+    padding-bottom: 120px;
+}
+
+.about-hero-title {
+
+    font-size: 60px;
+
+    font-weight: bold;
+
+    line-height: 1.2;
+}
+
+.about-hero-text {
+
+    font-size: 20px;
+
+    line-height: 1.9;
+
+    max-width: 850px;
+
+    margin: auto;
+}
+
+
+/* ================= ABOUT SECTION ================= */
+
+.about-main-section {
+
+    padding: 120px 0;
+}
+
+.advocate-image {
+
+    border-radius: 30px;
+
+    height: 650px;
+
+    width: 100%;
+
+    object-fit: cover;
+
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.1);
+}
+
+
+/* ================= EXPERIENCE ================= */
+
+.experience-box {
+
+    background: white;
+
+    padding: 35px 20px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+
+    transition: 0.4s;
+}
+
+.experience-box:hover {
+
+    transform: translateY(-8px);
+}
+
+.experience-box h2 {
+
+    font-size: 45px;
+
+    color: #0d1b2a;
+
+    font-weight: bold;
+}
+
+
+/* ================= WHY SECTION ================= */
+
+.why-section {
+
+    background: #f8f9fa;
+
+    padding: 120px 0;
+}
+
+.why-box {
+
+    background: white;
+
+    padding: 50px 30px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+
+    transition: 0.4s;
+}
+
+.why-box:hover {
+
+    transform: translateY(-10px);
+
+    background: #0d1b2a;
+
+    color: white;
+}
+
+.why-box i {
+
+    font-size: 55px;
+
+    color: #ffc107;
+
+    margin-bottom: 20px;
+}
+
+
+/* ================= CTA ================= */
+
+.about-cta-section {
+
+    background: #0d1b2a;
+
+    padding: 100px 0;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width: 768px) {
+
+    .about-hero-title {
+
+        font-size: 40px;
+    }
+
+    .about-hero-text {
+
+        font-size: 18px;
+    }
+
+    .advocate-image {
+
+        height: auto;
+    }
+
+}
+
+/* ================= FLASH MESSAGE ================= */
+
+.flash-container {
+
+    margin-top: 100px;
+}
+
+.alert {
+
+    border-radius: 15px;
+
+    padding: 18px;
+
+    font-weight: 500;
+}
+
+/* ================= ADMIN LOGIN ================= */
+
+.admin-login-section {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    background: #f8f9fa;
+
+    padding: 120px 0;
+}
+
+.login-card {
+
+    background: white;
+
+    padding: 50px;
+
+    border-radius: 30px;
+
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.08);
+}
+
+.login-title {
+
+    font-size: 40px;
+
+    font-weight: bold;
+
+    color: #0d1b2a;
+}
+
+
+/* ================= DASHBOARD ================= */
+
+.dashboard-section {
+
+    padding: 140px 0;
+
+    min-height: 100vh;
+}
+
+.dashboard-title {
+
+    font-size: 45px;
+
+    font-weight: bold;
+
+    color: #0d1b2a;
+}
+
+.table {
+
+    background: white;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
